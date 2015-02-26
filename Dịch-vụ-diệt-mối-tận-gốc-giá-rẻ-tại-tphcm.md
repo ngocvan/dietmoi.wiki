@@ -18,13 +18,13 @@ Tuy nhiên, bạn cũng đừng quá chủ quan trước kết quả thu đượ
 
 trước tiên , bạn phải xác định loại mối đang đối phó là gì. Thông thường, có hai loại mối mà những cư dân đô thị phải thường xuyên lo lắng là mối gỗ và mối đất.
 
-1. Mối Gỗ
+- Mối Gỗ
 
 dich vu diet moi tan goc gia re tai ho chi minh
 
 Mối gỗ sống theo bầy nhỏ, cư trú trong gỗ khô. Chúng không có bất kỳ kết nối nào với đất, thường được thấy ở các vùng ẩm ướt dọc theo bờ biển và chịu trách nhiệm cho hầu hết các vụ phá hoại của ngày hôm nay.
 
-2. Mối Đất
+- Mối Đất
 
 Mối đất thường xây dựng đường ngầm trong đất. Chúng vào nhà thông qua các nền đất hoặc thông qua một tòa nhà gần đó. Chúng thường chui lên từ mặt đất và thực hiện các vụ phá hoại từ mặt đất lên.
 
@@ -34,25 +34,25 @@ Bạn sẽ khó tìm thấy mối đất hơn mối gỗ nên chúng cũng sẽ 
 
 Sau khi xác định được loại mối đang phải đối mặt, bạn hãy tham khảo 4 biện pháp diệt mối tận gốc hiệu quả ở nhà sau đây.
 
-1. dùng thuốc trừ sâu và áp dụng xà phòng
+- dùng thuốc trừ sâu và áp dụng xà phòng
 
 hóa chất trừ sâu và bọt xà phòng là cách phổ biến nhất để bạn cứu đồ sử dụng của mình thoát khỏi mối. Tuy nhiên, với cách diệt mối tận gốc này, bạn có thể lựa chọn hình thức khí hay lỏng để dùng nhưng sẽ phải dọn ra khỏi ngôi nhà một khoảng thời gian.
 
 Một sản phẩm [diệt mối tận gốc](http://dietmoitangocgiare.com) đã được chứng minh rằng có hiệu quả tích cực trong việc phòng ngừa mối mọt là Termidor SC Fipronil.
 
-2. Lấp đất với nước
+- Lấp đất với nước
 
 Đối với mối sinh trưởng dưới lòng đất, một ý tưởng tuyệt vời là hãy làm ngập đất. Sau khi xác định được các khu vực đã bị nhiễm mối, ta sẽ lấp đất hoàn toàn khu vực này bằng nước.
 
 Đây là cách giúp bạn có thể dọn bỏ bất kỳ vấn đề nào liên quan tới các còn mối ngoài trời. Cách diệt mối tận gốc này hiệu quả vì mối không thể bơi và sẽ nhanh chóng bị chết đuối sau khi nước đã được bơm đầy tràn cả một vùng rộng lớn.
 
-3. Thay đổi nhiệt độ
+- Thay đổi nhiệt độ
 
 Một trong những số biện pháp diệt mối tận gốc hiệu quả khác là ta hãy áp dụng nút điều chỉnh nhiệt độ nóng lạnh trong toàn bộ không gian đang bị nhiễm mối của của ngôi nhà. Bởi theo khoa học, mối không thể sống tại mức -20 độ C hoặc thấp hơn. Đồng thời, nhiệt độ nóng trên 120 độ F hoặc cao hơn trong một khoảng thời gian trên 35 phút cũng sẽ giết chết mối hoàn toàn.
 
 Có nhiều cách để đạt được nhiệt độ này dù loại mối bạn gặp phải đang tác oai tác oái tại ngoài trời. Đối với nhiệt độ lạnh, một trong những phương pháp phổ biến là sử dụng nitơ lỏng. Đối với nhiệt độ nóng, không có giải pháp nào đơn giản hơn cách dung một ngọn lửa để đốt cháy mối. Thậm chí, để tăng nhiệt độ đủ cao trong một thời gian đủ lâu để diệt mối , bạn có thể tận dụng mặt đất trong những ngày nắng gay gắt.
 
-6. áp dụng Tuyến trùng
+- áp dụng Tuyến trùng
 
 Đây được xem là một biện pháp phổ biến để làm giảm mối và giảm thiệt hại về mối. Tuyến trùng chính là một con sâu nhỏ được xem là ký sinh trùng tự nhiên để phòng trừ sâu bệnh, dịch hại và tất nhiên bao gồm cả những con mối.
 
